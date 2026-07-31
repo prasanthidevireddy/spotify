@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Signup</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/signup.css">
+</head>
+
+<body>
+
+<div class="signup-container">
+
+    <div class="signup-box">
+
+        <i class="fab fa-spotify spotify-logo"></i>
+
+        <h2>Create your Spotify Account</h2>
+
+        <form id="signupForm">
+
+            <div class="mb-3">
+                <label>Name</label>
+                <input type="text"
+                id="name"
+                class="form-control"
+                placeholder="Enter Name">
+            </div>
+
+            <div class="mb-3">
+                <label>Email</label>
+                <input type="email"
+                id="email"
+                class="form-control"
+                placeholder="Enter Email">
+            </div>
+
+            <div class="mb-3">
+                <label>Password</label>
+                <input type="password"
+                id="password"
+                class="form-control"
+                placeholder="Enter Password">
+            </div>
+
+            <div class="mb-3">
+                <label>Confirm Password</label>
+                <input type="password"
+                id="confirmPassword"
+                class="form-control"
+                placeholder="Confirm Password">
+            </div>
+
+            <button class="btn btn-success w-100 signup-btn">
+
+                CREATE ACCOUNT
+
+            </button>
+
+        </form>
+
+        <p class="mt-4">
+
+            Already have an account?
+
+            <a href="login.html">
+
+                Login
+
+            </a>
+
+        </p>
+
+    </div>
+
+</div>
+
+<script src="js/signup.js"></script>
+
+</body>
+</html>
